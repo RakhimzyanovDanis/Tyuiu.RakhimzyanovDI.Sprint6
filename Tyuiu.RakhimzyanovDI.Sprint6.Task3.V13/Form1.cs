@@ -54,18 +54,20 @@ namespace Tyuiu.RakhimzyanovDI.Sprint6.Task3.V13
             { 17, 22, -3, 32, -11 },
             { 9, 28, 1, -9, -2 }};
 
-            int[,] res = ds.Calculate(matrix);
+            int[,] sortedMatrix = ds.Calculate(matrix);
 
-            // настройка таблицы результата
+            // 3. Вывод результата в DataGridView (очищаем перед выводом)
+            dataGridViewResult.Rows.Clear();
             dataGridViewResult.ColumnCount = 5;
-            dataGridViewResult.RowCount = 5;
+
             for (int i = 0; i < 5; i++)
             {
+                string[] row = new string[5];
                 for (int j = 0; j < 5; j++)
                 {
-                    dataGridViewResult.Columns[j].Width = 25;  // одинаковые узкие ячейки, как в исходной
-                    dataGridViewResult.Rows[i].Cells[j].Value = Convert.ToString(res[i, j]);
+                    row[j] = sortedMatrix[i, j].ToString();
                 }
+                dataGridViewResult.Rows.Add(row);
             }
         }
 
