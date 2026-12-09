@@ -53,5 +53,15 @@ namespace Tyuiu.RakhimzyanovDI.Sprint6.Task0.V23
                 MessageBox.Show("Введены неверныне данные", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
+
+        private void IfLabel_RDI_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void textBoxResult_TextChanged_1(object sender, EventArgs e)
+        {
+
+        }
     }
 }

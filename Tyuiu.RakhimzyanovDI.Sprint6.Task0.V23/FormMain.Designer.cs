@@ -52,6 +52,7 @@
             IfLabel_RDI.Size = new Size(110, 21);
             IfLabel_RDI.TabIndex = 2;
             IfLabel_RDI.Text = "Условие:";
+            IfLabel_RDI.Click += IfLabel_RDI_Click;
             // 
             // InputLabel_RDI
             // 
@@ -118,6 +119,7 @@
             textBoxResult.Size = new Size(163, 23);
             textBoxResult.TabIndex = 10;
             textBoxResult.Click += ResultLabel_RDI_Click;
+            textBoxResult.TextChanged += textBoxResult_TextChanged_1;
             // 
             // ButtonResult_RDI
             // 
