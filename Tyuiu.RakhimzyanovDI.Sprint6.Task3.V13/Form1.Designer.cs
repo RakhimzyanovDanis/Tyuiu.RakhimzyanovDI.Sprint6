@@ -34,9 +34,10 @@
             LabelIf_RDI = new Label();
             buttonHelp_RDI = new Button();
             ButtonResult_RDI = new Button();
-            textBoxResult = new TextBox();
             dataGridViewMatrix = new DataGridView();
+            dataGridViewResult = new DataGridView();
             ((System.ComponentModel.ISupportInitialize)dataGridViewMatrix).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dataGridViewResult).BeginInit();
             SuspendLayout();
             // 
             // IfLabel_RDI
@@ -102,31 +103,32 @@
             ButtonResult_RDI.Text = "Выполнить";
             ButtonResult_RDI.Click += ButtonResult_RDI_Click;
             // 
-            // textBoxResult
-            // 
-            textBoxResult.Location = new Point(574, 93);
-            textBoxResult.Name = "textBoxResult";
-            textBoxResult.ReadOnly = true;
-            textBoxResult.Size = new Size(163, 23);
-            textBoxResult.TabIndex = 15;
-            textBoxResult.TextChanged += textBoxResult_TextChanged;
-            // 
             // dataGridViewMatrix
             // 
             dataGridViewMatrix.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridViewMatrix.Location = new Point(243, 60);
+            dataGridViewMatrix.Location = new Point(252, 96);
             dataGridViewMatrix.Name = "dataGridViewMatrix";
-            dataGridViewMatrix.Size = new Size(299, 251);
+            dataGridViewMatrix.Size = new Size(156, 185);
             dataGridViewMatrix.TabIndex = 16;
+            dataGridViewMatrix.CellContentClick += dataGridViewMatrix_CellContentClick;
             dataGridViewMatrix.Click += Form1_Load;
+            // 
+            // dataGridViewResult
+            // 
+            dataGridViewResult.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dataGridViewResult.Location = new Point(574, 96);
+            dataGridViewResult.Name = "dataGridViewResult";
+            dataGridViewResult.Size = new Size(156, 185);
+            dataGridViewResult.TabIndex = 17;
+            dataGridViewResult.CellContentClick += dataGridViewResult_CellContentClick;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(dataGridViewResult);
             Controls.Add(dataGridViewMatrix);
-            Controls.Add(textBoxResult);
             Controls.Add(ButtonResult_RDI);
             Controls.Add(buttonHelp_RDI);
             Controls.Add(LabelIf_RDI);
@@ -137,6 +139,7 @@
             Text = "Спринт 6 | Таск 3 | Вариант 13 | Рахимзянов Д. И.";
             Load += Form1_Load;
             ((System.ComponentModel.ISupportInitialize)dataGridViewMatrix).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dataGridViewResult).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -149,7 +152,7 @@
         private Label LabelIf_RDI;
         private Button buttonHelp_RDI;
         private Button ButtonResult_RDI;
-        private TextBox textBoxResult;
         private DataGridView dataGridViewMatrix;
+        private DataGridView dataGridViewResult;
     }
 }
