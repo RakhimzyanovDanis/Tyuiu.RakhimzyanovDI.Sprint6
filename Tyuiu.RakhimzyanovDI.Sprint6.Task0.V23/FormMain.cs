@@ -63,5 +63,10 @@ namespace Tyuiu.RakhimzyanovDI.Sprint6.Task0.V23
         {
 
         }
+
+        private void textBoxVarX_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }

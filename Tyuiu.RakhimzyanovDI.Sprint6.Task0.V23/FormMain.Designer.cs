@@ -110,6 +110,7 @@
             textBoxVarX.Name = "textBoxVarX";
             textBoxVarX.Size = new Size(160, 23);
             textBoxVarX.TabIndex = 9;
+            textBoxVarX.TextChanged += textBoxVarX_TextChanged;
             // 
             // textBoxResult
             // 
