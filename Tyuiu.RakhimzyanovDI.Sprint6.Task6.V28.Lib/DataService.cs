@@ -21,7 +21,7 @@ namespace Tyuiu.RakhimzyanovDI.Sprint6.Task6.V28.Lib
                     }
                 }
             }
-            return resStr;
+            return resStr.Trim();
         }
     }
 }
