@@ -192,7 +192,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1046, 450);
+            ClientSize = new Size(1046, 452);
             Controls.Add(SinusChart);
             Controls.Add(SpravkaButton);
             Controls.Add(SaveButton);
